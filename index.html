@@ -3,259 +3,282 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>3Gingers Consulting | Professional services leadership, AI-enabled delivery</title>
-<meta name="description" content="3Gingers Consulting: fractional professional services leadership and AI-enabled delivery operations for technology integrators, VARs, and AI consultancies. Fifteen years of services P&L experience from C1, Presidio, WWT, and Data Strategy.">
+<title>3Gingers Consulting | Professional services advisory for technology integrators</title>
+<meta name="description" content="3Gingers Consulting is a professional services advisory firm for systems integrators, VARs, and AI consultancies: fractional services leadership, delivery reviews, fixed-fee discipline, and AI-enabled delivery operations.">
 <meta property="og:title" content="3Gingers Consulting">
-<meta property="og:description" content="Professional services leadership without the headcount. Services P&L, delivery governance, fixed-fee discipline, and AI-enabled operations.">
+<meta property="og:description" content="Say the hard thing early. Services leadership, delivery reviews, and AI-enabled operations for technology integrators.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.threegingers.net/">
 <link rel="canonical" href="https://www.threegingers.net/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%2317120F'/%3E%3Cg fill='%23E2703A'%3E%3Cpath d='M12 3c2.6 4.4 3.4 7 0 10.6C8.6 10 9.4 7.4 12 3Z'/%3E%3Cpath d='M12 3c2.6 4.4 3.4 7 0 10.6C8.6 10 9.4 7.4 12 3Z' transform='rotate(120 12 12)'/%3E%3Cpath d='M12 3c2.6 4.4 3.4 7 0 10.6C8.6 10 9.4 7.4 12 3Z' transform='rotate(240 12 12)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="brand/3gingers-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #17120F;
-    --ash: #241D18;
     --bone: #EDE6DC;
-    --soft: #B5A899;
+    --raised: #F6F1EA;
+    --ink: #17120F;
+    --ash: #2A2320;
     --grey: #8A7E74;
+    --body: #4A403A;
     --copper: #E2703A;
-    --line: rgba(237, 230, 220, 0.16);
-    --line-strong: rgba(237, 230, 220, 0.28);
+    --copper-text: #A54A1C;
+    --line: #CFC5B8;
+    --line-ink: rgba(237, 230, 220, 0.18);
+    --sans: "Archivo", Arial, sans-serif;
+    --serif: "Newsreader", Georgia, serif;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
   body {
     margin: 0;
-    background: var(--ink);
-    color: var(--bone);
-    font-family: "Newsreader", Georgia, serif;
-    font-size: 17px;
-    line-height: 1.65;
+    background: var(--bone);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.6;
   }
   ::selection { background: var(--copper); color: var(--ink); }
-  a { color: var(--copper); }
-  :focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; border-radius: 2px; }
+  a { color: var(--copper-text); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  :focus-visible { outline: 2px solid var(--copper-text); outline-offset: 3px; border-radius: 2px; }
   .skip {
     position: absolute; left: -9999px; top: 0;
-    background: var(--copper); color: var(--ink);
-    padding: 10px 18px; font-family: "Archivo", Arial, sans-serif; font-weight: 700;
+    background: var(--ink); color: var(--bone);
+    padding: 10px 18px; font-family: var(--sans); font-weight: 700;
   }
   .skip:focus { left: 16px; top: 16px; z-index: 100; }
 
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 32px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+
+  .label {
+    font-family: var(--sans); font-weight: 600; font-size: 12px;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey);
+    margin: 0;
+  }
+
+  /* ---------- wordmark ---------- */
+  .wordmark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+  .wordmark svg { width: 26px; height: 26px; display: block; flex: none; }
+  .wordmark .wtext { display: flex; flex-direction: column; line-height: 1; }
+  .wordmark .wname { font-family: var(--sans); font-weight: 800; font-size: 21px; letter-spacing: -0.02em; }
+  .wordmark .wsub {
+    font-family: var(--sans); font-weight: 500; font-size: 9.5px;
+    letter-spacing: 0.3em; text-transform: uppercase; color: var(--grey); margin-top: 4px;
+  }
 
   /* ---------- nav ---------- */
   .nav {
     position: sticky; top: 0; z-index: 50;
-    background: var(--ink);
+    background: rgba(237, 230, 220, 0.94);
+    backdrop-filter: blur(6px);
     border-bottom: 1px solid var(--line);
   }
   .nav-inner {
     display: flex; align-items: center; justify-content: space-between;
-    gap: 28px; padding: 18px 32px; max-width: 1100px; margin: 0 auto;
+    gap: 28px; padding: 14px 32px; max-width: 1120px; margin: 0 auto;
   }
-  .wordmark { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--bone); }
-  .wordmark svg { width: 20px; height: 20px; display: block; }
-  .wordmark .wname { font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 17px; letter-spacing: -0.01em; }
-  .wordmark .wsub { font-style: italic; font-size: 15px; color: var(--soft); margin-left: 2px; }
-  .nav-links { display: flex; gap: 26px; }
+  .nav-links { display: flex; gap: 30px; }
   .nav-links a {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 600; font-size: 13px;
-    letter-spacing: 0.06em; text-transform: uppercase;
-    color: var(--soft); text-decoration: none;
+    font-family: var(--sans); font-weight: 600; font-size: 14px;
+    color: var(--body); text-decoration: none;
   }
-  .nav-links a:hover { color: var(--bone); }
-  .nav .btn { padding: 10px 20px; font-size: 13px; }
+  .nav-links a:hover { color: var(--ink); }
+  .nav .btn { padding: 10px 18px; font-size: 14px; }
 
   /* ---------- buttons ---------- */
   .btn {
     display: inline-block;
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 14px;
-    letter-spacing: 0.03em;
+    font-family: var(--sans); font-weight: 700; font-size: 16px;
     background: var(--copper); color: var(--ink);
-    padding: 14px 26px; border-radius: 3px; text-decoration: none;
+    padding: 14px 24px; border-radius: 3px; text-decoration: none;
     border: 1px solid var(--copper);
   }
-  .btn:hover { background: var(--bone); border-color: var(--bone); }
-  .btn.ghost { background: transparent; color: var(--bone); border: 1px solid var(--line-strong); }
-  .btn.ghost:hover { border-color: var(--bone); background: transparent; }
+  .btn:hover { background: var(--ink); border-color: var(--ink); color: var(--bone); }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: var(--bone); }
+  .on-ink .btn:hover { background: var(--bone); border-color: var(--bone); color: var(--ink); }
+  .on-ink .btn.ghost { color: var(--bone); border-color: var(--line-ink); }
+  .on-ink .btn.ghost:hover { border-color: var(--bone); background: transparent; color: var(--bone); }
+  .ctas { display: flex; gap: 12px; flex-wrap: wrap; }
 
   /* ---------- hero ---------- */
-  .hero { padding: 110px 0 104px; border-bottom: 1px solid var(--line); }
-  .kicker {
-    font-style: italic; font-size: 18px; color: var(--copper);
-    margin: 0 0 26px;
-  }
+  .hero { padding: 104px 0 96px; border-bottom: 1px solid var(--ink); }
+  .hero .label { margin-bottom: 28px; }
   .hero h1 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800;
-    font-size: clamp(38px, 5.2vw, 64px);
-    line-height: 1.04; letter-spacing: -0.022em;
-    margin: 0 0 28px; max-width: 17ch;
+    font-family: var(--sans); font-weight: 800;
+    font-size: clamp(44px, 7vw, 88px);
+    line-height: 0.98; letter-spacing: -0.035em;
+    margin: 0 0 32px; max-width: 12ch;
   }
-  .hero h1 .copper { color: var(--copper); }
-  .hero-sub {
-    font-size: 19px; line-height: 1.6; color: var(--soft);
-    max-width: 62ch; margin: 0 0 40px;
-  }
-  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+  .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: end; }
+  .hero-sub { font-size: 21px; line-height: 1.5; color: var(--body); margin: 0 0 36px; max-width: 34ch; }
+  .hero-aside { border-left: 1px solid var(--line); padding-left: 28px; }
+  .hero-aside p { margin: 0 0 14px; font-size: 16px; color: var(--body); }
+  .hero-aside p:last-child { margin: 0; }
+  .hero-aside strong { font-family: var(--sans); font-weight: 700; color: var(--ink); font-size: 15px; }
 
   /* ---------- sections ---------- */
-  section { padding: 84px 0; border-bottom: 1px solid var(--line); }
-  .sec-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 20px; }
-  .sec-index {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 14px;
-    letter-spacing: 0.14em; color: var(--copper);
-  }
+  section { padding: 96px 0; border-bottom: 1px solid var(--line); }
+  .sec-head { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; margin-bottom: 48px; align-items: end; }
   .sec-head h2 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800;
-    font-size: clamp(26px, 3vw, 36px); letter-spacing: -0.018em;
-    margin: 0;
+    font-family: var(--sans); font-weight: 800;
+    font-size: clamp(30px, 3.6vw, 44px); line-height: 1.05; letter-spacing: -0.025em;
+    margin: 14px 0 0;
   }
-  .sec-intro { color: var(--soft); max-width: 66ch; margin: 0 0 34px; font-size: 18px; }
+  .sec-head .intro { margin: 0; color: var(--body); font-size: 19px; max-width: 52ch; }
 
-  /* practice rows */
-  .row {
-    display: grid; grid-template-columns: 84px 1fr; gap: 18px;
-    padding: 32px 0; border-top: 1px solid var(--line);
+  /* services */
+  .services { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
+  .svc { padding: 30px 28px 34px 0; border-bottom: 1px solid var(--line); }
+  .svc:not(:nth-child(3n+1)) { padding-left: 28px; border-left: 1px solid var(--line); }
+  .svc .n { font-family: var(--sans); font-weight: 600; font-size: 13px; color: var(--grey); letter-spacing: 0.08em; }
+  .svc h3 {
+    font-family: var(--sans); font-weight: 700; font-size: 21px; line-height: 1.2;
+    letter-spacing: -0.012em; margin: 10px 0 10px;
   }
-  .row .num {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 19px;
-    color: var(--copper); letter-spacing: 0.04em; padding-top: 3px;
-  }
-  .row h3 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 21px;
-    letter-spacing: -0.01em; margin: 0 0 8px;
-  }
-  .row p { margin: 0; color: var(--soft); max-width: 64ch; font-size: 16.5px; }
+  .svc p { margin: 0; color: var(--body); font-size: 16.5px; }
 
-  /* record ledger */
-  .ledger {
-    display: grid; grid-template-columns: repeat(3, 1fr);
-    gap: 44px 36px; margin-top: 16px;
+  /* engagements */
+  .engage { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .eng {
+    background: var(--raised); border: 1px solid var(--line); border-radius: 4px;
+    padding: 30px 28px; display: flex; flex-direction: column;
   }
-  .cell { border-top: 1px solid var(--line-strong); padding-top: 18px; }
+  .eng .label { color: var(--copper-text); }
+  .eng h3 { font-family: var(--sans); font-weight: 800; font-size: 25px; letter-spacing: -0.02em; margin: 12px 0 12px; line-height: 1.1; }
+  .eng p { margin: 0 0 20px; color: var(--body); font-size: 16.5px; }
+  .eng ul { list-style: none; margin: auto 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); }
+  .eng li { font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--body); padding: 4px 0; }
+  .eng li::before { content: "·"; color: var(--grey); margin-right: 8px; }
+
+  /* ink band: method */
+  .ink-band { background: var(--ink); color: var(--bone); border-bottom: none; }
+  .ink-band .label { color: #B5A899; }
+  .ink-band .sec-head .intro { color: #B5A899; }
+  .quote {
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: clamp(30px, 4vw, 50px); line-height: 1.15; letter-spacing: -0.01em;
+    margin: 0 0 72px; max-width: 24ch;
+  }
+  .quote .q { color: var(--copper); }
+  .rules { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--line-ink); }
+  .rule { padding: 28px 24px 0 0; }
+  .rule + .rule { padding-left: 24px; border-left: 1px solid var(--line-ink); }
+  .rule .n { font-family: var(--sans); font-weight: 600; font-size: 13px; color: var(--grey); letter-spacing: 0.08em; }
+  .rule h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; margin: 10px 0 10px; line-height: 1.2; }
+  .rule p { margin: 0; color: #B5A899; font-size: 16px; }
+
+  /* results ledger */
+  .ledger { display: grid; grid-template-columns: repeat(3, 1fr); gap: 44px 40px; }
+  .cell { border-top: 1px solid var(--ink); padding-top: 18px; }
   .cell .big {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800;
-    font-size: clamp(34px, 3.6vw, 46px); letter-spacing: -0.02em;
-    color: var(--copper); line-height: 1; margin: 0 0 12px;
-    font-variant-numeric: tabular-nums;
+    font-family: var(--sans); font-weight: 800;
+    font-size: clamp(36px, 3.8vw, 50px); letter-spacing: -0.03em;
+    line-height: 1; margin: 0 0 14px; font-variant-numeric: tabular-nums;
   }
-  .cell .what { margin: 0 0 6px; font-size: 16px; }
-  .cell .where { margin: 0; font-size: 13.5px; color: var(--grey); font-style: italic; }
+  .cell .what { margin: 0 0 8px; font-size: 16.5px; color: var(--body); }
+  .cell .where { margin: 0; font-family: var(--sans); font-size: 13px; font-weight: 600; color: var(--grey); }
+  .ledger-note { margin: 48px 0 0; font-style: italic; color: var(--grey); font-size: 16px; }
 
-  /* career */
-  .career { margin-top: 72px; }
-  .career h3 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 20px;
-    letter-spacing: -0.01em; margin: 0 0 18px;
-  }
-  .c-row {
-    display: grid; grid-template-columns: 150px 1fr; gap: 18px;
-    padding: 13px 0; border-top: 1px solid var(--line);
-    align-items: baseline;
-  }
-  .c-row .yrs {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 600; font-size: 13px;
-    letter-spacing: 0.07em; color: var(--copper); font-variant-numeric: tabular-nums;
-  }
-  .c-row .role { font-family: "Archivo", Arial, sans-serif; font-weight: 600; font-size: 16px; }
-  .c-row .co { font-style: italic; color: var(--grey); font-size: 15px; }
+  /* who we serve */
+  .serve { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; border-top: 1px solid var(--ink); padding-top: 28px; }
+  .serve h3 { font-family: var(--sans); font-weight: 700; font-size: 20px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .serve p { margin: 0; color: var(--body); font-size: 16.5px; }
+  .ecos { margin-top: 48px; display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: baseline; }
+  .ecos span:not(.label) { font-family: var(--sans); font-weight: 600; font-size: 15px; color: var(--body); }
 
-  /* method */
-  .method-row {
-    display: grid; grid-template-columns: 84px 1fr; gap: 18px;
-    padding: 30px 0; border-top: 1px solid var(--line);
+  /* firm */
+  .firm-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: start; }
+  .firm-grid .copy p { margin: 0 0 18px; color: var(--body); }
+  .firm-grid .copy p.lead { color: var(--ink); font-size: 21px; line-height: 1.5; }
+  .card {
+    background: var(--ink); color: var(--bone); border-radius: 4px;
+    padding: 30px 30px 26px;
   }
-  .method-row .num {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 19px;
-    color: var(--soft); letter-spacing: 0.04em; padding-top: 3px;
-  }
-  .method-row h3 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 21px;
-    letter-spacing: -0.01em; margin: 0 0 8px;
-  }
-  .method-row p { margin: 0; color: var(--soft); max-width: 64ch; font-size: 16.5px; }
-
-  /* about */
-  .about-grid { display: grid; grid-template-columns: 1.45fr 1fr; gap: 56px; align-items: start; }
-  .about-grid .bio p { color: var(--soft); font-size: 17px; margin: 0 0 18px; }
-  .about-grid .bio p:first-of-type { color: var(--bone); font-size: 18.5px; }
-  .facts {
-    background: var(--ash); border: 1px solid var(--line);
-    border-radius: 4px; padding: 30px 28px;
-  }
-  .facts h3 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800; font-size: 22px;
-    letter-spacing: -0.01em; margin: 0 0 4px;
-  }
-  .facts .loc { font-style: italic; color: var(--grey); font-size: 14.5px; margin: 0 0 24px; }
-  .facts dt {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 700; font-size: 11px;
-    letter-spacing: 0.16em; text-transform: uppercase; color: var(--copper);
-    margin: 18px 0 6px;
-  }
-  .facts dd { margin: 0; font-size: 14.5px; color: var(--soft); line-height: 1.6; }
+  .card h3 { font-family: var(--sans); font-weight: 700; font-size: 24px; margin: 0; letter-spacing: -0.015em; }
+  .card .role { font-style: italic; color: var(--copper); margin: 2px 0 22px; font-size: 19px; }
+  .card p { margin: 0 0 16px; color: #B5A899; font-size: 15.5px; line-height: 1.6; }
+  .card dl { margin: 22px 0 0; border-top: 1px solid var(--line-ink); padding-top: 6px; }
+  .card dt { font-family: var(--sans); font-weight: 600; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--grey); margin: 14px 0 4px; }
+  .card dd { margin: 0; font-size: 14.5px; color: #D6CCBF; }
+  .card a { color: var(--bone); }
 
   /* contact */
-  .contact { padding: 110px 0; }
+  .contact { padding: 112px 0; border-bottom: 1px solid var(--ink); }
   .contact h2 {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800;
-    font-size: clamp(32px, 4.5vw, 52px); letter-spacing: -0.02em;
-    line-height: 1.08; margin: 0 0 22px; max-width: 20ch;
+    font-family: var(--sans); font-weight: 800;
+    font-size: clamp(38px, 5.5vw, 68px); letter-spacing: -0.03em;
+    line-height: 1.0; margin: 18px 0 24px; max-width: 16ch;
   }
-  .contact p { color: var(--soft); max-width: 58ch; font-size: 18px; margin: 0 0 36px; }
-  .contact .loc { font-size: 14px; color: var(--grey); font-style: italic; margin-top: 26px; }
+  .contact p { color: var(--body); max-width: 56ch; font-size: 20px; margin: 0 0 36px; }
+  .contact .loc { font-size: 15px; color: var(--grey); font-style: italic; margin: 28px 0 0; }
 
   /* footer */
-  footer { padding: 36px 0; }
-  .foot-inner {
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 20px; flex-wrap: wrap;
-  }
-  .foot-inner .wordmark .wname { font-size: 15px; }
-  .foot-inner .fineprint { font-size: 13px; color: var(--grey); font-style: italic; }
+  footer { padding: 36px 0 48px; }
+  .foot-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .fineprint { font-family: var(--sans); font-size: 13px; color: var(--grey); margin: 0; }
+  .fineprint a { color: var(--grey); }
+  .fineprint a:hover { color: var(--ink); }
 
-  @media (max-width: 900px) {
+  @media (max-width: 960px) {
     .nav-links { display: none; }
+    .hero-grid, .sec-head, .firm-grid { grid-template-columns: 1fr; gap: 32px; }
+    .hero-aside { border-left: none; padding-left: 0; border-top: 1px solid var(--line); padding-top: 24px; }
+    .services { grid-template-columns: 1fr 1fr; }
+    .svc:not(:nth-child(3n+1)) { padding-left: 0; border-left: none; }
+    .svc:nth-child(2n) { padding-left: 28px; border-left: 1px solid var(--line); }
+    .engage, .serve { grid-template-columns: 1fr; }
+    .rules { grid-template-columns: 1fr 1fr; }
+    .rule:nth-child(3) { padding-left: 0; border-left: none; }
+    .rule { padding-bottom: 28px; }
     .ledger { grid-template-columns: 1fr 1fr; }
-    .about-grid { grid-template-columns: 1fr; }
-    .row, .method-row { grid-template-columns: 56px 1fr; }
   }
-  @media (max-width: 600px) {
+  @media (max-width: 620px) {
+    body { font-size: 17px; }
     .wrap { padding: 0 22px; }
-    .nav-inner { padding: 16px 22px; }
-    .hero { padding: 72px 0 68px; }
-    .ledger { grid-template-columns: 1fr; gap: 34px; }
-    .c-row { grid-template-columns: 1fr; gap: 2px; }
-    .row, .method-row { grid-template-columns: 1fr; gap: 8px; }
+    .nav-inner { padding: 12px 22px; }
     .nav .btn { display: none; }
+    .hero { padding: 64px 0 64px; }
+    section { padding: 72px 0; }
+    .services, .rules, .ledger { grid-template-columns: 1fr; }
+    .svc:nth-child(2n) { padding-left: 0; border-left: none; }
+    .rule + .rule { padding-left: 0; border-left: none; border-top: 1px solid var(--line-ink); }
+    .ledger { gap: 32px; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    * { animation: none !important; transition: none !important; }
   }
 </style>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 24 24">
+    <g fill="#E2703A">
+      <path id="petal" d="M12 12.6C10.1 10.4 10 6.6 12 2.4c2 4.2 1.9 8 0 10.2z"/>
+      <use href="#petal" transform="rotate(120 12 12.6)"/>
+      <use href="#petal" transform="rotate(240 12 12.6)"/>
+    </g>
+  </symbol>
+</svg>
+
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
   <div class="nav-inner">
-    <a class="wordmark" href="#top">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#E2703A"><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z"/><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z" transform="rotate(120 12 12)"/><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z" transform="rotate(240 12 12)"/></g></svg>
-      <span class="wname">3Gingers</span><span class="wsub">Consulting</span>
+    <a class="wordmark" href="#top" aria-label="3Gingers Consulting, home">
+      <svg aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wtext"><span class="wname">3Gingers</span><span class="wsub">Consulting</span></span>
     </a>
     <nav class="nav-links" aria-label="Site">
-      <a href="#practice">Practice</a>
-      <a href="#record">Record</a>
-      <a href="#method">Method</a>
-      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#engagements">Engagements</a>
+      <a href="#method">How we work</a>
+      <a href="#results">Results</a>
+      <a href="#firm">The firm</a>
     </nav>
-    <a class="btn" href="#contact">Start a conversation</a>
+    <a class="btn" href="#contact">Book a conversation</a>
   </div>
 </header>
 
@@ -263,222 +286,239 @@
 
   <section class="hero" id="top">
     <div class="wrap">
-      <p class="kicker">3Gingers Consulting · independent technology consulting</p>
-      <h1>Professional services isn't <span class="copper">a cost center.</span></h1>
-      <p class="hero-sub">Over two decades building and running delivery organizations, we've been proving it: a $65M services P&amp;L at C1, 115% fixed-fee delivery efficiency at Presidio, 250% services growth at Eastern Computer Exchange. The right operating model, not headcount or heroics, is what drives performance. 3Gingers brings that operating model to your services organization, fractional and on demand: delivery governance, SOW discipline, pricing, and AI-enabled operations.</p>
-      <div class="hero-ctas">
-        <a class="btn" href="#contact">Start a conversation</a>
-        <a class="btn ghost" href="#record">See the record</a>
+      <p class="label">Professional services advisory · technology integrators</p>
+      <h1>Say the hard thing early.</h1>
+      <div class="hero-grid">
+        <div>
+          <p class="hero-sub">3Gingers helps systems integrators, VARs, and AI consultancies run services businesses that make money on purpose: honest scoping, delivery that reports the truth, and margin that survives the signature.</p>
+          <div class="ctas">
+            <a class="btn" href="#contact">Book a conversation</a>
+            <a class="btn ghost" href="#engagements">See how we engage</a>
+          </div>
+        </div>
+        <div class="hero-aside">
+          <p><strong>Who calls us.</strong> Services leaders whose margin won't move, whose utilization won't climb, or whose fixed-fee book is drifting.</p>
+          <p><strong>What they get.</strong> An operating model built inside $1B+ integrators, sized for their organization and handed over to their team.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="practice">
+  <section id="services">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-index">01</span>
-        <h2>The practice</h2>
-      </div>
-      <p class="sec-intro">Six things, all of them learned the hard way inside delivery organizations. Everything below has been done at scale first and adapted down.</p>
-
-      <div class="row">
-        <span class="num">01</span>
         <div>
+          <p class="label">Services</p>
+          <h2>Six practice areas, one services P&amp;L.</h2>
+        </div>
+        <p class="intro">Each of these was built at scale inside a delivery organization first, then adapted for firms that can't yet justify a full-time executive to own it.</p>
+      </div>
+
+      <div class="services">
+        <div class="svc">
+          <span class="n">01</span>
           <h3>Fractional services leadership</h3>
-          <p>Executive ownership of the services P&L: margin, utilization, forecasting, capacity, and delivery performance. Done with your bench and your tools, without the full-time executive hire.</p>
+          <p>Executive ownership of margin, utilization, forecasting, capacity, and delivery performance, using your bench and your tools.</p>
         </div>
-      </div>
-
-      <div class="row">
-        <span class="num">02</span>
-        <div>
-          <h3>AI-enabled operations</h3>
-          <p>Your delivery methodology codified into an AI operating system: project intake, weekly health reviews, change control, milestone acceptance, portfolio rollups. Outputs stay source-grounded, with citations and confidence levels, because AI work still needs governance.</p>
-        </div>
-      </div>
-
-      <div class="row">
-        <span class="num">03</span>
-        <div>
+        <div class="svc">
+          <span class="n">02</span>
           <h3>Delivery governance and fixed-fee discipline</h3>
-          <p>SOW scoping and pricing for time-and-materials and fixed-fee work, change control, escalation protocols, and the review gates that keep margin from leaking after signature.</p>
+          <p>SOW scoping and pricing, change control, escalation protocols, and the review gates that stop margin leaking after signature.</p>
         </div>
-      </div>
-
-      <div class="row">
-        <span class="num">04</span>
-        <div>
+        <div class="svc">
+          <span class="n">03</span>
+          <h3>AI-enabled delivery operations</h3>
+          <p>Your methodology codified into AI-assisted intake, health reviews, change control, and portfolio rollups. Outputs cite their sources, because AI work still needs governance.</p>
+        </div>
+        <div class="svc">
+          <span class="n">04</span>
           <h3>Offer and practice development</h3>
-          <p>New service offerings end to end: market sizing, business case financials (NPV, ROI, payback), rate cards, tiered delivery models, and go-to-market recommendations.</p>
+          <p>New service offerings end to end: market sizing, business case financials, rate cards, tiered delivery models, and go-to-market.</p>
         </div>
-      </div>
-
-      <div class="row">
-        <span class="num">05</span>
-        <div>
+        <div class="svc">
+          <span class="n">05</span>
           <h3>M&amp;A and post-merger services</h3>
-          <p>Services-side due diligence and integration: PSA consolidation, playbook harmonization, bench and partner rationalization, done after the deal team moves on.</p>
+          <p>Services-side diligence and integration: PSA consolidation, playbook harmonization, and bench and partner rationalization after the deal team moves on.</p>
         </div>
-      </div>
-
-      <div class="row">
-        <span class="num">06</span>
-        <div>
+        <div class="svc">
+          <span class="n">06</span>
           <h3>Partner and subcontractor ecosystems</h3>
-          <p>Grading, onboarding, and co-delivery governance for systems integrators and subcontractors, with SLA accountability on both sides of the contract.</p>
+          <p>Grading, onboarding, and co-delivery governance for integrators and subcontractors, with SLA accountability on both sides of the contract.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="record">
+  <section id="engagements">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-index">02</span>
-        <h2>The record</h2>
+        <div>
+          <p class="label">Engagements</p>
+          <h2>Three ways to work with us.</h2>
+        </div>
+        <p class="intro">Every engagement starts with a plain-spoken conversation about what's actually wrong. Most clients start with a review and decide from there.</p>
       </div>
-      <p class="sec-intro">Numbers from fifteen years of services leadership, each attached to the company where it happened. Ask for the story behind any of them.</p>
+
+      <div class="engage">
+        <div class="eng">
+          <p class="label">Diagnose</p>
+          <h3>Delivery review</h3>
+          <p>A fixed-scope look at your portfolio, SOWs, and reporting. You get a written readout of where margin is going and which green projects are really red.</p>
+          <ul>
+            <li>Fixed fee, fixed scope</li>
+            <li>Portfolio and SOW audit</li>
+            <li>Findings ranked by dollars at risk</li>
+          </ul>
+        </div>
+        <div class="eng">
+          <p class="label">Lead</p>
+          <h3>Fractional leadership</h3>
+          <p>Part-time executive ownership of your services organization: the P&amp;L, the forecast, the escalations, and the weekly cadence that holds them together.</p>
+          <ul>
+            <li>Ongoing monthly retainer</li>
+            <li>Owns the services P&amp;L</li>
+            <li>Works inside your team and tools</li>
+          </ul>
+        </div>
+        <div class="eng">
+          <p class="label">Build</p>
+          <h3>Build and hand off</h3>
+          <p>A defined project to stand up something you'll own afterwards: a new offering, a governance framework, or an AI-enabled delivery system.</p>
+          <ul>
+            <li>Scoped deliverables</li>
+            <li>Built with your people</li>
+            <li>Documented and transferred</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="ink-band on-ink">
+    <div class="wrap">
+      <p class="label" style="margin-bottom:22px">How we work</p>
+      <p class="quote"><span class="q">“</span>Green status, red reality. We fix the second one.</p>
+
+      <div class="rules">
+        <div class="rule">
+          <span class="n">01</span>
+          <h3>Scope before signature</h3>
+          <p>Every SOW gets a services review before it's signed. Conflicts are logged and changes documented before anyone agrees to them.</p>
+        </div>
+        <div class="rule">
+          <span class="n">02</span>
+          <h3>Numbers before opinions</h3>
+          <p>Utilization, time data, project health, profitability. Decisions come from the data; the narrative follows.</p>
+        </div>
+        <div class="rule">
+          <span class="n">03</span>
+          <h3>Enterprise quality first</h3>
+          <p>Design the offering for enterprise quality, then tier it down. The reverse order produces discounts, not tiers.</p>
+        </div>
+        <div class="rule">
+          <span class="n">04</span>
+          <h3>Build the plumbing</h3>
+          <p>Commission models and delivery frameworks only stick when the governance behind them exists. Most turnaround work is plumbing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Results</p>
+          <h2>The operating model, measured.</h2>
+        </div>
+        <p class="intro">What our approach has produced inside services organizations, each number tied to where it happened. Ask us for the story behind any of them.</p>
+      </div>
 
       <div class="ledger">
         <div class="cell">
           <p class="big">$65M</p>
-          <p class="what">Professional services P&amp;L, 100+ person organization across North America and India</p>
+          <p class="what">Services P&amp;L run across a 100+ person organization in North America and India</p>
           <p class="where">C1 (ConvergeOne)</p>
         </div>
         <div class="cell">
-          <p class="big">mid-50s → mid-70s</p>
-          <p class="what">Billable utilization, driven up 20 points year over year alongside 10%+ gross margin improvement</p>
+          <p class="big">+20 pts</p>
+          <p class="what">Billable utilization, mid-50s to mid-70s in a year, with 10%+ gross margin improvement</p>
           <p class="where">C1 (ConvergeOne)</p>
         </div>
         <div class="cell">
           <p class="big">115%</p>
-          <p class="what">Fixed-fee delivery efficiency, sustained over four years through post-mortems on every engagement</p>
+          <p class="what">Fixed-fee delivery efficiency, sustained for four years with a post-mortem on every engagement</p>
           <p class="where">Presidio</p>
         </div>
         <div class="cell">
           <p class="big">$6M → $16M</p>
-          <p class="what">Services revenue in two years, up 167%, with controllable expenses down 15% at the same time</p>
+          <p class="what">Services revenue in two years, while controllable expenses fell 15%</p>
           <p class="where">Data Strategy</p>
         </div>
         <div class="cell">
           <p class="big">250%</p>
-          <p class="what">Top-line services growth over five years, to $10M+ annually, building the practice from zero</p>
+          <p class="what">Services growth over five years to $10M+ annually, from a standing start</p>
           <p class="where">Eastern Computer Exchange</p>
         </div>
         <div class="cell">
           <p class="big">$57M+</p>
-          <p class="what">Net new GP pipeline from business cases for emerging-technology service offerings</p>
+          <p class="what">Net new gross profit pipeline from business cases for emerging-technology offerings</p>
           <p class="where">World Wide Technology</p>
         </div>
       </div>
+    </div>
+  </section>
 
-      <div class="career">
-        <h3>Where the record comes from</h3>
-        <div class="c-row">
-          <span class="yrs">2026 – present</span>
-          <span><span class="role">VP, AI Service Delivery</span> <span class="co">· Vetted Portal, AI services consulting</span></span>
+  <section id="clients">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <p class="label">Who we serve</p>
+          <h2>Built for firms that sell services.</h2>
         </div>
-        <div class="c-row">
-          <span class="yrs">2025 – 2026</span>
-          <span><span class="role">VP, Professional Services</span> <span class="co">· C1 (ConvergeOne), $1B+ systems integrator</span></span>
+        <p class="intro">We work with companies whose revenue depends on delivering projects well, and whose customers are in healthcare, higher education, state and local government, and the enterprise.</p>
+      </div>
+
+      <div class="serve">
+        <div>
+          <h3>Systems integrators</h3>
+          <p>Regional and national integrators growing a services line alongside product revenue.</p>
         </div>
-        <div class="c-row">
-          <span class="yrs">2021 – 2025</span>
-          <span><span class="role">Director, Professional Services</span> <span class="co">· Presidio, $6B global systems integrator</span></span>
+        <div>
+          <h3>Value-added resellers</h3>
+          <p>VARs turning attached services into a practice with its own margin and its own P&amp;L.</p>
         </div>
-        <div class="c-row">
-          <span class="yrs">2018 – 2021</span>
-          <span><span class="role">Services Technical Product Manager</span> <span class="co">· World Wide Technology, $13B integrator</span></span>
+        <div>
+          <h3>AI consultancies</h3>
+          <p>Young firms that sell AI work and need delivery governance before they need more headcount.</p>
         </div>
-        <div class="c-row">
-          <span class="yrs">2015 – 2017</span>
-          <span><span class="role">Director, Professional Services</span> <span class="co">· Data Strategy, regional integrator</span></span>
-        </div>
-        <div class="c-row">
-          <span class="yrs">2010 – 2015</span>
-          <span><span class="role">Managing Director, Professional Services</span> <span class="co">· Eastern Computer Exchange</span></span>
-        </div>
-        <div class="c-row">
-          <span class="yrs">2008 – 2010</span>
-          <span><span class="role">Desktop Virtualization Practice Lead</span> <span class="co">· Data Strategy</span></span>
-        </div>
-        <div class="c-row">
-          <span class="yrs">2005 – 2008</span>
-          <span><span class="role">Senior Systems / Virtualization Engineer</span> <span class="co">· BDO Seidman LLP</span></span>
-        </div>
-        <div class="c-row">
-          <span class="yrs">2000 – 2005</span>
-          <span><span class="role">IT Coordinator</span> <span class="co">· Hamilton Farm Bureau</span></span>
-        </div>
+      </div>
+
+      <div class="ecos">
+        <span class="label">Ecosystems</span>
+        <span>Cisco</span><span>HPE / Aruba</span><span>Palo Alto Networks</span><span>Dell</span><span>Pure Storage</span><span>NetApp</span><span>VMware</span><span>NVIDIA</span>
       </div>
     </div>
   </section>
 
-  <section id="method">
+  <section id="firm">
     <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-index">03</span>
-        <h2>The method</h2>
-      </div>
-      <p class="sec-intro">Four rules that show up in every engagement: the operating models, governance frameworks, and metrics systems that turn service delivery into something financially disciplined, scalable, and repeatable, independent of who is running it day to day.</p>
-
-      <div class="method-row">
-        <span class="num">01</span>
-        <div>
-          <h3>Scope before signature</h3>
-          <p>Every SOW gets a services review before it is signed. Scope conflicts are logged, and changes are documented before anyone agrees to them.</p>
+      <div class="firm-grid">
+        <div class="copy">
+          <p class="label" style="margin-bottom:14px">The firm</p>
+          <p class="lead">3Gingers Consulting is an independent advisory firm based in Holland, Michigan, working with services organizations across North America.</p>
+          <p>We exist because most troubled projects were troubled on day one, and most services organizations find out months later. Our work is closing that gap: scoping that's honest before signature, reporting that's honest during delivery, and economics that hold up after.</p>
+          <p>You work directly with the people doing the work. There's no bench of junior analysts between you and the advice, and everything we build is designed for your team to run without us.</p>
         </div>
-      </div>
-
-      <div class="method-row">
-        <span class="num">02</span>
-        <div>
-          <h3>Numbers before opinions</h3>
-          <p>Utilization and time data, project health, profitability reporting. Decisions come from the data; the narrative follows.</p>
-        </div>
-      </div>
-
-      <div class="method-row">
-        <span class="num">03</span>
-        <div>
-          <h3>Enterprise quality first</h3>
-          <p>Design the offering for enterprise quality, then tier it to the customer. The reverse order produces discounts, not tiers.</p>
-        </div>
-      </div>
-
-      <div class="method-row">
-        <span class="num">04</span>
-        <div>
-          <h3>Build the accountability infrastructure</h3>
-          <p>Margin-based commission models and delivery frameworks only stick when the governance behind them is built first. That is the turnaround work, and most of it is plumbing.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="sec-head">
-        <span class="sec-index">04</span>
-        <h2>The consultant</h2>
-      </div>
-      <div class="about-grid">
-        <div class="bio">
-          <p>Kris Stam built his career inside systems integrators: Eastern Computer Exchange, Data Strategy, World Wide Technology, Presidio, and C1, rising from systems engineer to VP of Professional Services. He has owned services P&amp;Ls from $6M to $65M, led delivery organizations of 100+ people across North America and India, and run the full lifecycle: SOW scoping and pricing, PMO governance, bench and capacity planning, partner ecosystems, and executive escalations for healthcare, higher education, SLED, and enterprise clients.</p>
-          <p>He now leads AI service delivery at Vetted Portal, an AI services consulting firm, where fifteen years of delivery practice is codified into a Claude-based operating system: 36 prompts, 11 skills, and 15 templates covering intake to signoff, with source-grounded outputs. 3Gingers Consulting offers that experience directly, without the layers between you and the person doing the work.</p>
-        </div>
-        <div class="facts">
+        <div class="card">
           <h3>Kris Stam</h3>
-          <p class="loc">Holland, Michigan</p>
+          <p class="role">Principal</p>
+          <p>Two decades inside systems integrators, from systems engineer to VP of Professional Services, including leadership roles at C1, Presidio, and World Wide Technology. Has owned services P&amp;Ls from $6M to $65M.</p>
           <dl>
-            <dt>Education</dt>
-            <dd>B.S. Business, IT Management, Western Governors University</dd>
-            <dt>Certifications</dt>
-            <dd>IBM Generative AI for Executives · ITIL Foundations · VCAP5-DTD · VCP6-DT · VCP · MCSE</dd>
-            <dt>Ecosystems</dt>
-            <dd>Cisco · HPE/Aruba · Palo Alto Networks · Dell · Pure Storage · NetApp · VMware · NVIDIA</dd>
-            <dt>LinkedIn</dt>
-            <dd><a href="https://www.linkedin.com/in/kristopher-stam/" target="_blank" rel="noopener">linkedin.com/in/kristopher-stam</a></dd>
+            <dt>Credentials</dt>
+            <dd>B.S. Business, IT Management · ITIL · VCAP · IBM Generative AI for Executives</dd>
+            <dt>Profile</dt>
+            <dd><a href="https://www.linkedin.com/in/kristopher-stam/" target="_blank" rel="noopener">LinkedIn</a></dd>
           </dl>
         </div>
       </div>
@@ -487,14 +527,14 @@
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <h2>Start a conversation.</h2>
-      <p>Services margin that will not move. Utilization that will not climb. A fixed-fee engagement that is drifting, or AI adoption that needs governance more than enthusiasm. The first conversation is plain-spoken and free.</p>
-      <div class="hero-ctas">
-        <a class="btn" href="mailto:stamkj@gmail.com">stamkj@gmail.com</a>
+      <p class="label">Contact</p>
+      <h2>Tell us what isn't working.</h2>
+      <p>Margin that won't move, a fixed-fee engagement that's drifting, or AI adoption that needs governance more than enthusiasm. The first conversation is free and we'll tell you plainly whether we can help.</p>
+      <div class="ctas">
+        <a class="btn" href="mailto:kris@threegingers.net?subject=3Gingers%20conversation">Book a conversation</a>
         <a class="btn ghost" href="tel:+16168868703">616.886.8703</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/kristopher-stam/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
-      <p class="loc">Holland, Michigan · working with clients across North America</p>
+      <p class="loc">Holland, Michigan · clients across North America</p>
     </div>
   </section>
 
@@ -502,11 +542,11 @@
 
 <footer>
   <div class="wrap foot-inner">
-    <a class="wordmark" href="#top">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#E2703A"><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z"/><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z" transform="rotate(120 12 12)"/><path d="M12 2c3 5 4 8 0 12-4-4-3-7 0-12Z" transform="rotate(240 12 12)"/></g></svg>
-      <span class="wname">3Gingers</span><span class="wsub">Consulting</span>
+    <a class="wordmark" href="#top" aria-label="3Gingers Consulting, back to top">
+      <svg aria-hidden="true"><use href="#mark"/></svg>
+      <span class="wtext"><span class="wname">3Gingers</span><span class="wsub">Consulting</span></span>
     </a>
-    <p class="fineprint">© 2026 3Gingers Consulting · <a href="https://www.threegingers.net/">threegingers.net</a> · <a href="https://3g.gember.io/">3Gingers client sign in</a> · <a href="privacy.html">Privacy</a></p>
+    <p class="fineprint">© 2026 3Gingers Consulting · <a href="https://3g.gember.io/">Client sign in</a> · <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 
