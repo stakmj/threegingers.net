@@ -8,10 +8,16 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://www.threegingers.net/privacy.html">
 <link rel="icon" href="brand/3gingers-mark.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/Archivo-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Newsreader-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face { font-family: "Archivo"; src: url("fonts/Archivo-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Archivo"; src: url("fonts/Archivo-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Archivo"; src: url("fonts/Archivo-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
   :root {
     --ink: #17120F;
     --bone: #EDE6DC;
@@ -46,7 +52,7 @@
   }
   .wordmark svg { width: 20px; height: 20px; align-self: center; }
   .wordmark .wname {
-    font-family: "Archivo", Arial, sans-serif; font-weight: 800;
+    font-family: "Archivo", Arial, sans-serif; font-weight: 600;
     font-size: 17px; letter-spacing: -0.01em;
   }
   .wordmark .wsub {
@@ -57,7 +63,7 @@
   main { padding: 64px 0 96px; }
   h1 {
     font-family: "Archivo", Arial, sans-serif;
-    font-weight: 800;
+    font-weight: 600;
     font-size: clamp(1.9rem, 5vw, 2.6rem);
     letter-spacing: -0.02em;
     line-height: 1.1;
@@ -66,9 +72,7 @@
   .updated {
     font-family: "Archivo", Arial, sans-serif;
     font-weight: 600;
-    font-size: 12px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 13px;
     color: var(--grey);
     margin: 0 0 32px;
   }
@@ -93,7 +97,7 @@
   }
   .fineprint {
     font-family: "Archivo", Arial, sans-serif;
-    font-weight: 500;
+    font-weight: 400;
     font-size: 13px;
     color: var(--grey);
     margin: 0;
